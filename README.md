@@ -21,11 +21,6 @@ Process:
 Output:
 - Result: `9 -> 7 -> 5` (represents 579 in reverse order)
 
-## What I learned
-- Linked list traversal
-- Recursion for reversing
-- Building a linked list from computed output
-- Handling carry logic indirectly using numeric conversion
 
 ## Tech
 - C#
